@@ -1,7 +1,6 @@
-FROM node:18-alpine
+FROM node:22-slim
 
-WORKDIR /usr/src/app 
-
+WORKDIR /usr/src/app
 
 COPY package*.json ./
 
@@ -11,5 +10,4 @@ COPY . .
 
 EXPOSE 3001
 
-CMD [ "node", "src/server.js" ]
-
+CMD ["node", "src/server.js"]
